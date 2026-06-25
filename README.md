@@ -71,6 +71,7 @@ No se utiliza Spring Cloud, Eureka, ni API Gateway; la simplicidad es intenciona
 | Seguridad | JWT (JSON Web Tokens) con validación inter-servicio |
 | Comunicación Síncrona | RestTemplate con propagación automática de contexto |
 | Comunicación Asíncrona | STOMP sobre WebSockets (Spring WebSocket) |
+| Testing | JUnit 5 + @DataJpaTest + H2 (base de datos en memoria) |
 | Boilerplate | Lombok (`@RequiredArgsConstructor`, `@Data`, `@Builder`) |
 
 ---
